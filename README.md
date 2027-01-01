@@ -24,6 +24,14 @@ Every check is named. Every HOLD names the person who can clear it. Every verdic
 - [Interactive Handoff Gate demo](https://sghatge.github.io/handoff-gate/demo/)
 - [Six-slide carousel](https://sghatge.github.io/handoff-gate/carousel/)
 
+## Files in this repository
+
+- [Governance prototype (PDF)](docs/Handoff-Gate-Governance-Prototype.pdf): all 23 checks, the sample policy, the handoff package and the audit record
+- [Demo source](demo/index.html)
+- [Carousel source](carousel/index.html)
+- [Deployment steps](DEPLOYMENT.md)
+- [MIT license](LICENSE)
+
 ## What it does
 
 - Fail-closed decisions: missing evidence cannot silently pass.
